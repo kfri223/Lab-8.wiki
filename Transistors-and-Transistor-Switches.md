@@ -80,6 +80,7 @@ Circuit 3.
 
 
 **Lab Questions**
+
 3.d.) The current through the button in circuit 2 is higher than circuit 1 because the Voltage is higher in 2 than 1. Since V=IR, whichever Voltage is higher, and they have the same resistance, that current will be higher.
 
 3.e.) The voltage drop for our Vce was 1.52V. Our Vce is value is a little bit higher than the ideal and maximum listed in the database. I believe this is because every LED is not the same, ours could have a lower internal resistance. Could also be because our actual resistor values are lower than our ideal resistor values.
