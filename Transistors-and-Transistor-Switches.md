@@ -1,4 +1,4 @@
-![](https://github.com/kfri223/Lab-8/blob/master/image1.png)
+
 Lab 8- Transistors and Transistor Switches
 
 By: Katelyn Rice and Collin O'Donnell
@@ -57,6 +57,9 @@ Arduino codes approved by Robby in person. The LED blinked appropriately, as wel
 
 
 4e.)
+
+![](https://github.com/kfri223/Lab-8/blob/master/image1.png)
+
 The reason we did 3 separate graphs is because all 3 graphs are all very different. The 1st graph shows how tiny the currents were for Ib and Ic. If we did everything on one graph, the gain would be the only change you see while everything else would be nearly on the bottom of the graph looking like 0. 
 
 
