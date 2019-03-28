@@ -1,3 +1,4 @@
+![](https://github.com/kfri223/Lab-8/blob/master/image1.png)
 Lab 8- Transistors and Transistor Switches
 
 By: Katelyn Rice and Collin O'Donnell
