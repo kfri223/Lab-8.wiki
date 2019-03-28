@@ -1,5 +1,5 @@
-
 Lab 8- Transistors and Transistor Switches
+
 
 By: Katelyn Rice and Collin O'Donnell
 
@@ -62,8 +62,11 @@ Arduino codes approved by Robby in person. The LED blinked appropriately, as wel
 
 The reason we did 3 separate graphs is because all 3 graphs are all very different. The 1st graph shows how tiny the currents were for Ib and Ic. If we did everything on one graph, the gain would be the only change you see while everything else would be nearly on the bottom of the graph looking like 0. 
 
+![](https://github.com/kfri223/Lab-8/blob/master/image2.png)
 
 The 2nd graph shows the voltage at point T3 or Vce. On all of our graphs, our first point is with the Voltage Dim and the 2nd point is with Voltage Bright. All points after that is midpoint values. THIS IS APPLIED TO ALL 3 GRAPHS. 
+
+![](https://github.com/kfri223/Lab-8/blob/master/image3.png)
 
 The last graph shows the gain, percentage wise. When the light was dim, there was a very large gain, but when the light was bright, the gain was nearly 0. 
 
@@ -72,6 +75,9 @@ The last graph shows the gain, percentage wise. When the light was dim, there wa
 
 
 Circuit 3.
+
+![](https://github.com/kfri223/Lab-8/blob/master/image4.png)
+
 
 **Lab Questions**
 3.d.) The current through the button in circuit 2 is higher than circuit 1 because the Voltage is higher in 2 than 1. Since V=IR, whichever Voltage is higher, and they have the same resistance, that current will be higher.
@@ -85,15 +91,27 @@ Circuit 3.
 
 
 6e.)
+
+![](https://github.com/kfri223/Lab-8/blob/master/image5.png)
+
 The reason we did 3 separate graphs is because all 3 graphs are all very different. The 1st graph shows how tiny the currents were for Ib and Ic. If we did everything on one graph, the gain would be the only change you see while everything else would be nearly on the bottom of the graph looking like 0. 
+
+![](https://github.com/kfri223/Lab-8/blob/master/image6.png)
+
+
 The 2nd graph shows the voltage at point T3 or Vce. On all of our graphs, our first point is with the Voltage Dim and the 2nd point is with Voltage Bright. All points after that is midpoint values. THIS IS APPLIED TO ALL 3 GRAPHS. If we point our 2nd point at the end, then we would always have an upwards or downwards sloping graph.
+
+![](https://github.com/kfri223/Lab-8/blob/master/image7.png)
 
 
 The last graph shows the gain, percentage wise. This time, we had very large gains which is what we wanted. 
 Circuit 5.
 
+![](https://github.com/kfri223/Lab-8/blob/master/image8.png)
 
 Code for circuit 5. 
+
+![](https://github.com/kfri223/Lab-8/blob/master/image9.png)
 
 
 **Discussion**
